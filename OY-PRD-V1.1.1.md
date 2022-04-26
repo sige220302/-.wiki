@@ -28,7 +28,6 @@
 
 **异常情况**<br>
 安卓端，剪贴板与渠道包中均有share_code，此时两个share_code都会保存在本地。只是优先使用渠道包share_code，忽略剪贴板share_code<br>
-针对初次打开App未成功将share_code上报服务端的情况，两端每次打开App都将调接口上报share_code
 
 **备注**<br>
 马甲包需修改读取剪贴板中密钥的方式，由Luther跟进<br>
@@ -37,7 +36,6 @@
 * 入口
 <div align=center><img src="https://user-images.githubusercontent.com/103997540/165010874-5ff6f0af-881d-40b1-854e-ad92d7e38266.png" width="40%" height="40%" /></div>
 
-根据UI稿调整关于我们页面UI样式，官网字段改为获取后台官网字段，点击后外跳打开官网<br>
 长按右上角弹出包信息弹窗，可点击黑色遮罩关闭包信息弹窗，包信息展示规则如下：
 
 |  信息   | 展示规则  | 示例  |
