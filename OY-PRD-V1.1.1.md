@@ -68,13 +68,13 @@ iOS不做@好友功能
 ## 7.1. App端
 ### 7.1.1. 优化意见反馈页面&收集反馈信息
 <div align=center><img src="https://user-images.githubusercontent.com/103997540/165039600-a288ef6b-ec44-441b-89a3-766189849e0a.png
-" width="40%" height="40%" /></div>
+" width="50%" height="50%" /></div>
 根据原型与UI稿优化意见反馈页面交互，反馈类型为单选，非必填。用户填写反馈后，点击“提交”按钮，显示“提交中”loading，样式为toast。若提交成功则显示“提交成功”的页面，若提交失败则toast提示“反馈失败”<br>
 点击"提交"按钮后2s内再次点击不再将数据发送到后端（解决线上重复反馈问题）<br>
 支持用户上传图片，图片格式：png、jpg、gif、webp、heic。移动端不再对用户上传图片进行裁剪<br>
 * 字数过少提示
 <div align=center><img src="https://user-images.githubusercontent.com/103997540/165041446-468729c1-b56d-44f8-b6b8-05161860c31d.png
-" width="40%" height="40%" /></div>
+" width="50%" height="50%" /></div>
 若用户输入内容少于5个字符，则点击“提交”按钮时，toast提示用户：“請輸入不少於5個字符”，toast展示时长跟位置参照默认规范，若无则居中，展示1.5s<br>
 * 反馈成功
 <div align=center><img src="https://user-images.githubusercontent.com/103997540/165041957-190175f5-12e7-42b6-85c4-0e0eabe634df.png
