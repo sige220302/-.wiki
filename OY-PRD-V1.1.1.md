@@ -180,3 +180,10 @@ App端支持上滑翻页切换下一个视频；下滑翻页切换上一个视�
 下滑时手指滑动方向只要左右偏移不超过 45° 都会被判定为下滑，角度：135°——224°，应用在下滑翻页切换上一个视频场景下<br>
 左滑时手指滑动方向只要上下偏移不超过 45° 都会被判定为左滑，角度：225°——314°，暂不处理左滑手势<br>
 右滑时手指滑动方向只要上下偏移不超过 45° 都会被判定为右滑，角度：45°——134°，暂不处理右滑手势
+
+![image](https://user-images.githubusercontent.com/103997540/165422528-33a087e1-b5ce-484c-b005-a7c59f78c64c.png)
+![image](https://user-images.githubusercontent.com/103997540/165422561-8d5811e8-65ab-41bb-b97e-29d8e80749bf.png)
+![image](https://user-images.githubusercontent.com/103997540/165422579-a1e1541c-829f-4c9b-9e6f-06d371a29ef4.png)
+![image](https://user-images.githubusercontent.com/103997540/165422589-404b675b-33e0-4e7d-86a3-af6dccc5ab69.png)
+
+
