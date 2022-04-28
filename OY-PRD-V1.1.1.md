@@ -53,11 +53,9 @@
 新增短视频播放错误提示，当播放器报错时，提示如上图所示“视频播放错误/上滑看其他视频”与“重试”按钮。点击“重试”按钮，重新请求播放URL播放视频；当播放器未报错且用户非断网状态时，从视频被选中开始，10s后视频首帧画面还未播放出来，则提示如上图所示“视频加载超时/上滑看其他视频”与“重试”按钮。点击“重试”按钮，重新请求播放URL播放视频<br>
 点击“重试”按钮需显示点击效果
 
-# 5. 绑定手机号页面提示证书与隐私政策
-<div align=center><img src="https://user-images.githubusercontent.com/103997540/165017320-4a4bde76-07b8-4230-9b3b-a33de452b0d9.png" width="50%" height="50%" /></div>
-点击“隐私政策”，内跳打开写死的隐私政策链接；点击“安装证书”，则弹出安装证书图片，点击关闭icon与黑色遮罩均可关闭安全证书，若后台未配置安全证书，则App端不显示“和安全证书”并且整句提示居中显示
-<div align=center><img src="https://user-images.githubusercontent.com/103997540/165032285-7c84f480-481f-4000-8ca0-15cb4d06e8da.png" width="50%" height="50%" /></div>
-安装证书为后台——公共设置——其他配置中“上传安全证书”字段配置（非必填）
+# 5. 绑定手机号页面提示隐私政策
+<div align=center><img src="https://user-images.githubusercontent.com/103997540/165657955-8dd7b875-6d77-44a2-ae92-f45503a327dc.png" width="50%" height="50%" /></div>
+点击“隐私政策”，内跳打开隐私政策链接
 
 # 6. 优化非首页(推荐页)短视频底部评论栏
 <div align=center><img src="https://user-images.githubusercontent.com/103997540/165036748-37b2c993-f01c-43d7-a038-fd8ad1e27380.png" width="50%" height="50%" /></div>
