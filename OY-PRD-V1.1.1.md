@@ -100,7 +100,7 @@ iOS不做@好友功能
 未处理的用户反馈操作中显示“处理、忽略”操作选项，已处理的用户反馈操作中显示“忽略”操作选项，已忽略的用户反馈操作无操作选项<br>
 
 # 8. 播放视频时显示进度条
-<div align=center><img src="https://user-images.githubusercontent.com/103997540/165071848-136b8cea-83e4-4d37-b692-d47d85dc3f1d.png
+<div align=center><img src="https://user-images.githubusercontent.com/103997540/167062794-24261167-4f94-4ead-acbb-da50b23cfaae.png
 " width="50%" height="50%" /></div>
 
 ## 8.1. 视频播放时进度条
@@ -112,13 +112,13 @@ iOS不做@好友功能
 视频暂停时，进度条高度与锚点放大；视频开始播放时，进度条变成默认状态
 
 ## 8.3. 拖拽进度时的进度条
-拖拽进度时，进度条高度与锚点放大，锚点样式更改，同时进度条上方显示进度时间数字，格式：锚点时间/总时长<br>
+拖拽进度时，进度条高度与锚点放大，同时进度条上方显示进度时间数字，格式：锚点时间/总时长<br>
 拖拽后手指释放离开屏幕，拖拽进度条样式保持1.2s<br>
 时间数字使用等宽字体，且固定在页面中间，不随进度条移动而移动<br>
 拖拽进度条显示进度时间数字时，隐藏用户昵称、视频标题、开通会员按钮、购买金币按钮、广告标题、广告下载按钮、作品合集
 
 * 操作热区
-<div align=center><img src="https://user-images.githubusercontent.com/103997540/165075908-a0a0a4c2-585a-4ead-a29d-9711c89870f9.png
+<div align=center><img src="https://user-images.githubusercontent.com/103997540/167062846-03e99dbe-84e1-4974-962d-a64e2f52d27c.png
 " width="50%" height="50%" /></div>
 
 操作热区为进度条上下的一段区域，具体高度由UI稿提供，在进度条操作热区内，屏幕左侧右滑不会返回上一页；屏幕右侧左滑不会打开UP主页面。左滑右滑均只会调整视频进度
