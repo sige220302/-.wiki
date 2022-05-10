@@ -179,4 +179,35 @@ App端支持上滑翻页切换下一个视频；下滑翻页切换上一个视�
 左滑时手指滑动方向只要上下偏移不超过 45° 都会被判定为左滑，角度：225°——314°，暂不处理左滑手势<br>
 右滑时手指滑动方向只要上下偏移不超过 45° 都会被判定为右滑，角度：45°——134°，暂不处理右滑手势
 
+# 10. 新增免费视频提示
+<div align=center><img src="https://user-images.githubusercontent.com/103997540/167522964-52ebb36e-11e3-4960-9103-5751163444d3.png
+" width="50%" height="50%" /></div>
+免费视频的用户昵称上方显示“免费视频”标签，点击此标签不触发任何事件
 
+# 11. 新增网络权限判断逻辑
+<div align=center><img src="https://user-images.githubusercontent.com/103997540/167523415-21544800-0587-45c7-ab45-f0540afaaf6f.png
+" width="50%" height="50%" /></div>
+用户开启飞行模式后，打开OnlyYou，发起请求时弹出如上图所示提示，弹窗出现后2min内不重复出现<br>
+点击取消按钮与黑色背景遮罩，则隐藏此提示弹窗；点击“去设置”按钮则打开设备——设置页面
+
+<div align=center><img src="https://user-images.githubusercontent.com/103997540/167523680-09156105-c7df-4e41-8704-2d979ecaedcb.png
+" width="50%" height="50%" /></div>
+应用有Wi-Fi权限且无无线数据权限，且未连接到Wifi，打开OnlyYou，发起请求时弹出如上图所示提示，弹窗出现后2min内不重复出现<br>
+点击取消按钮与黑色背景遮罩，则隐藏此提示弹窗；点击“去设置”按钮则打开设备——设置——App——OnlyYou页面
+
+<div align=center><img src="https://user-images.githubusercontent.com/103997540/167523852-bad0cf09-b0b5-40ee-9d0c-29bdd1b65437.png
+" width="50%" height="50%" /></div>
+应用无Wi-Fi权限且无无线数据权限，打开OnlyYou**优先唤起申请系统权限弹窗**，若用户未授权，则发起请求时弹出如上图所示提示，弹窗出现后2min内不重复出现<br>
+点击取消按钮与黑色背景遮罩，则隐藏此提示弹窗；点击“去设置”按钮则打开设备——设置——App——OnlyYou页面
+
+# 12. 预览视频播放结束后，展示开通会员&购买金币提示
+<div align=center><img src="https://user-images.githubusercontent.com/103997540/167524252-b30f10e0-7135-4a1e-8f7c-161c5ae127d0.png
+" width="50%" height="50%" /></div>
+播放会员视频预览视频结束后，页面内背景添加黑色蒙版，隐藏开通会员提示，展示如上图所示提示。点击重试按钮，重新播放此预览视频，点击“开通会员”跳转打开开通会员页面
+
+<div align=center><img src="https://user-images.githubusercontent.com/103997540/167524509-0c3e71e1-5b26-43da-a8af-1ab544cfa0f8.png
+" width="50%" height="50%" /></div>
+播放金币视频预览视频结束后，页面内背景添加黑色蒙版，隐藏开通会员提示，展示如上图所示提示<br>
+点击重试按钮，重新播放此预览视频，点击“确认支付”直接支付金币，不再进行二次提示；若无可用金币，则展示无金币时的提示（逻辑、UI不变），如下图
+<div align=center><img src="https://user-images.githubusercontent.com/103997540/167524709-eae1e152-853c-4477-b96b-6b229ddff64c.png
+" width="50%" height="50%" /></div>
