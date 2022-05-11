@@ -230,17 +230,14 @@ App端支持上滑翻页切换下一个视频；下滑翻页切换上一个视�
 
 # 14. 优化安装广告
 ## 14.1. 优化移动端安装广告
-<div align=center><img src="https://user-images.githubusercontent.com/103997540/167532772-b77b6f6f-3bc6-45df-b4bf-a3c93deda547.png
+<div align=center><img src="https://user-images.githubusercontent.com/103997540/167792556-079b545c-631f-4359-92a3-7eb6c8006d51.png
 " width="50%" height="50%" /></div>
 移除原安装广告逻辑，新安装广告采用弹窗展示形式，可点击关闭icon与黑色背景遮罩关闭安装广告。根据后台排序展示安装广告，最多展示5个安装广告<br>
-广告图与App icon加载时，使用默认占位图代替展示。广告图与App icon加载完成后正常展示<br>
+App icon加载时，使用默认占位图代替展示。App icon加载完成后正常展示<br>
 * 点击热区<br>
 点击各应用的“下载”按钮，根据后台配置跳转对应页面，下载按钮最小点击热区需大于88*88<br>
-* 异常情况<br>
-若后台未配置默认第一个数据的“广告图”，则移动端使用默认图
 
 ## 14.2. 【后台—广告管理—安装广告】字段调整
-新增“广告图”字段，可空，格式支持JPG、GIF、PNG、JEG、文件不大于4MB<br>
 原“广告图片”字段改名为App icon<br>
 新增“广告描述”字段，可空，不超过20个字符
 
