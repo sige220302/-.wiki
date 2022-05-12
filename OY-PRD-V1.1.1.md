@@ -185,19 +185,23 @@ App端支持上滑翻页切换下一个视频；下滑翻页切换上一个视�
 免费视频的用户昵称上方显示“免费视频”标签，点击此标签不触发任何事件
 
 # 11. 新增网络权限判断逻辑
-<div align=center><img src="https://user-images.githubusercontent.com/103997540/167523415-21544800-0587-45c7-ab45-f0540afaaf6f.png
+## 11.1. iOS
+<div align=center><img src="https://user-images.githubusercontent.com/103997540/167979520-d13ac7cf-f8e7-4c44-ba05-73eb29589527.png
 " width="50%" height="50%" /></div>
-用户开启飞行模式后，打开OnlyYou，发起请求时弹出如上图所示提示，弹窗出现后2min内不重复出现<br>
+飞行模式开启时，打开OnlyYou，发起请求时弹出如上图所示模态框提示，弹窗出现后2min内不重复出现<br>
 点击取消按钮与黑色背景遮罩，则隐藏此提示弹窗；点击“去设置”按钮则打开设备——设置页面
-
-<div align=center><img src="https://user-images.githubusercontent.com/103997540/167523680-09156105-c7df-4e41-8704-2d979ecaedcb.png
-" width="50%" height="50%" /></div>
-应用有Wi-Fi权限且无无线数据权限，且未连接到Wifi，打开OnlyYou，发起请求时弹出如上图所示提示，弹窗出现后2min内不重复出现<br>
-点击取消按钮与黑色背景遮罩，则隐藏此提示弹窗；点击“去设置”按钮则打开设备——设置——App——OnlyYou页面
 
 <div align=center><img src="https://user-images.githubusercontent.com/103997540/167523852-bad0cf09-b0b5-40ee-9d0c-29bdd1b65437.png
 " width="50%" height="50%" /></div>
 应用无Wi-Fi权限且无无线数据权限，打开OnlyYou**优先唤起申请系统权限弹窗**，若用户未授权，则发起请求时弹出如上图所示提示，弹窗出现后2min内不重复出现<br>
+点击取消按钮与黑色背景遮罩，则隐藏此提示弹窗；点击“去设置”按钮则打开设备——设置——App——OnlyYou页面
+
+## 11.2. Android
+* 小米机型补充逻辑
+<div align=center><img src="https://user-images.githubusercontent.com/103997540/167523852-bad0cf09-b0b5-40ee-9d0c-29bdd1b65437.png
+" width="50%" height="50%" /></div>
+触发场景：小米机型，打开OnlyYou，点击**无网络提示页面的“重试”按钮**，应用无Wi-Fi权限且无无线数据权限，弹出如上图所示模态框提示<br>
+弹窗出现后2min内不重复出现<br>
 点击取消按钮与黑色背景遮罩，则隐藏此提示弹窗；点击“去设置”按钮则打开设备——设置——App——OnlyYou页面
 
 # 12. 预览视频播放结束后，展示开通会员&购买金币提示
